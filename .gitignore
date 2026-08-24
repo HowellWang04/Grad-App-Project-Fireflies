@@ -1,0 +1,25 @@
+# Unity generated files
+unity/**/Library/
+unity/**/Temp/
+unity/**/Obj/
+unity/**/Build/
+unity/**/Builds/
+unity/**/Logs/
+unity/**/UserSettings/
+unity/**/*.csproj
+unity/**/*.sln
+unity/**/*.slnx
+unity/**/.vscode/
+
+# Arduino build output
+*.elf
+*.bin
+*.hex
+*.map
+
+# Local secrets
+*.local
+*.secret
+
+# Local agent settings
+.claude/settings.local.json
